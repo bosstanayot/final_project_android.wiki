@@ -25,7 +25,7 @@
 * หน้าประวัติ<br>
 ![](https://www.img.in.th/images/4ea4b0605fa01e48d41a2f437b28adcf.jpg)<br>
 ## APIs
-### API Firebase
+### API Firebase Database
 * URL<br>
 https://runranrun-a104c.firebaseio.com
 * SEND <br>
@@ -40,6 +40,43 @@ Map<String, Object> profile = new HashMap<String, Object>();
 ```
 * GET<br>
 https://runranrun-a104c.firebaseio.com/.json
+### API Firebase Authentication
+* GET<br>
+```
+ firebaseAuth = FirebaseAuth.getInstance();
+        firebaseAuthListener = new FirebaseAuth.AuthStateListener() {
+            @Override
+            public void onAuthStateChanged(@NonNull FirebaseAuth firebaseAuth) {
+                FirebaseUser user = firebaseAuth.getCurrentUser();
+                if(user != null){
+                    goMainScreen();
+                }
+            }
+        };
+```
+### API Facebook Login
+```
+ private CallbackManager callbackManager;
+callbackManager = CallbackManager.Factory.create();
+        loginButton = findViewById(R.id.logintButton);
+        loginButton.setReadPermissions(Arrays.asList("public_profile"));
+        loginButton.registerCallback(callbackManager, new FacebookCallback<LoginResult>() {
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                handleFacebookAccessToken(loginResult.getAccessToken());
+            }
+
+            @Override
+            public void onCancel() {
+                Toast.makeText(getApplicationContext(), R.string.cancel_login, Toast.LENGTH_SHORT).show();
+            }
+
+            @Override
+            public void onError(FacebookException error) {
+                Toast.makeText(getApplicationContext(), R.string.error_login, Toast.LENGTH_SHORT).show();
+            }
+        });
+```
 ## Link VDO
 
 ## Link APK
