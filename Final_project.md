@@ -7,3 +7,20 @@
 * มีการแชร์ แคลลอรี่และเวลาในการวิ่งแต่ละรอบได้โดยเลือกรูปมาใส่พื้นหลังได้ และทำการแชร์สกรีนช้อต
 * มีหน้าโปรไฟล์สำหรับเลือก น้ำหนัก และ เพศ โดยถ้าไม่กรอกน้ำหนัก น้ำหนักที่ใช้ในการคำนวณแคลจะเป็น 55 kg.
 * มีการเก็บประวัติ และ สามารถกดย้อนประวัติเพื่อดูหน้าสรุปแต่ละประวัติ ได้
+## User Interface
+* หน้า Login <br>
+![](https://www.img.in.th/images/14adb4bf76d1e126a23feacb611dfbf1.jpg)<br>
+* หน้าก่อนเริ่มวิ่ง<br>
+![](https://www.img.in.th/images/2b2eb0b380dcaf51d89cb8ee83777713.jpg)<br>
+* หน้าหลัก<br>
+![](https://www.img.in.th/images/39aecc4cd3b63dfcc2e7fa6d80224112.jpg)<br>
+* หน้าวิ่ง<br>
+![](https://www.img.in.th/images/c8aa08a9e2d2398235b8ec6532d6913d.jpg)<br>
+* หน้าสรุปผล<br>
+![](https://www.img.in.th/images/8e6cc6322da4f73bbea741b0f3d73413.jpg)<br>
+* หน้าแชร์<br>
+![](https://www.img.in.th/images/ca730ee6c2fbcb2f39d4b520e74aadb6.jpg)<br>
+* หน้าโปรไฟล์<br>
+![](https://www.img.in.th/images/1eb8ac5ad35467d52d715145d6da0805.jpg)<br>
+* หน้าประวัติ<br>
+![](https://www.img.in.th/images/4ea4b0605fa01e48d41a2f437b28adcf.jpg)<br>
