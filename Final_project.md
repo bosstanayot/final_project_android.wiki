@@ -25,7 +25,21 @@
 * หน้าประวัติ<br>
 ![](https://www.img.in.th/images/4ea4b0605fa01e48d41a2f437b28adcf.jpg)<br>
 ## APIs
-
+### API Firebase
+* URL<br>
+https://runranrun-a104c.firebaseio.com
+* SEND <br>
+```
+private Firebase mFirebase;
+Map<String, Object> profile = new HashMap<String, Object>();
+            profile.put(uid+"/gender", gendername);
+            profile.put(uid+"/weight", num_weight);
+            ProfileInfo.gender = gendername;
+            ProfileInfo.weight = num_weight;
+        mFirebase.updateChildren(profile);
+```
+* GET<br>
+https://runranrun-a104c.firebaseio.com/.json
 ## Link VDO
 
 ## Link APK
