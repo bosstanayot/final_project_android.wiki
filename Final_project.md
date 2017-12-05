@@ -84,4 +84,5 @@ callbackManager = CallbackManager.Factory.create();
 ## Test
 ![](https://www.img.in.th/images/32dea7dfb4f18b137afac34462bf9fbb.jpg)
 ## Play Store
+ชื่อแอพในPlay Store เปลี่ยนเป็น Another Step Runner
 [Play Store](https://play.google.com/store/apps/details?id=kmitl.project.bosstanayot.runranrun)
